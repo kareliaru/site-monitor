@@ -1,0 +1,11 @@
+{
+  "watch": ["server.js", "src"],
+  "ext": "js,json",
+  "ignore": [
+    "reports/**",
+    "*.db",
+    "*.db-journal",
+    "*.sqlite",
+    "*.sqlite-journal"
+  ]
+}

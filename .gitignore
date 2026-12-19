@@ -1,0 +1,21 @@
+# Зависимости и сборка
+**/node_modules/
+**/dist/
+
+# Секреты
+**/.env
+**/.env.*
+!**/.env.example
+
+# Локальная база и результаты
+/backend/*.db
+/backend/*.db-*
+/backend/reports/
+/backend/storage/
+
+# Логи
+*.log
+
+# Системные файлы
+.DS_Store
+Thumbs.db

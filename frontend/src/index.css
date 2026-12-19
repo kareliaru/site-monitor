@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Great+Vibes&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Pirata+One&display=swap');
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+.default-title {
+    font-family: "Inter", sans-serif;
+    font-size: 82px;
+  font-weight: 700;
+  line-height: 1;
+  margin-top: 30px;
+}
+.hidden{
+    display: none;
+}
+.navbar-custom {
+  height: 72px;
+}
+.theme-switch {
+    cursor: pointer;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    margin-right: 15px;
+    margin-left: auto;
+    width: 24px;
+    height: 24px;
+    color: black;
+    flex-shrink: 0;
+}
+.swich-image-light{
+    background-image: url('/images/moon.png');
+    width: 24px;
+    height: 24px;
+}
+.swich-image-dark{
+    background-image: url('/images/sun.png');
+    width: 24px;
+    height: 24px;
+
+}
+#profile-btn{
+        margin-right: 15px;
+        margin-left: auto; 
+    }
+
+td.button{
+    cursor: pointer;
+    
+}
+
+.red-text{
+    color: red;
+}
+
+
+.dark-bg {
+  background-image: url('/images/dark-bg.jpg');
+}
+.light-bg {
+    background-image: url('/images/light-bg3.jpg');
+    background-repeat: no-repeat;  
+    background-size: cover;         
+    background-attachment: fixed; 
+}
+.button-container {
+    display: flex;
+}
+.button-container li{
+    margin-left: auto; 
+}
+.auth-actions{
+        margin-left: auto;
+    }
+
+.navlink-whidth {
+  width: 150px;
+  text-align: center;
+}
+.navlink-height {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+.navlink-whidth:hover {
+  background-color: rgb(106, 43, 0);
+  color:white !important;
+}
+.dark-input::placeholder {
+  color: #cfcfcf;
+  opacity: 1;
+}
+.dark-card-bg {
+     background-image: url('/images/dark-card-bg.jpg');
+}
+.light-card-bg {
+   background-image: url('/images/light-card-bg.jpg');
+}
+.dark-input-bg {
+    background-image: url('/images/dark-card-bg.jpg') !important;
+    color: white;
+     background-repeat: no-repeat;  
+    background-size: cover;        
+    background-attachment: fixed;
+}
+.light-input-bg {
+   background-image: url('/images/light-bg2.jpg') !important;
+    background-repeat: no-repeat;  
+    background-size: cover;        
+    background-attachment: fixed; 
+}
+.light-select{
+   background-image: url('/images/light-card-bg.jpg') !important;
+}
+/* .dark-select{
+  background-image: url('/images/dark-card-bg.jpg') !important;
+} */
+.dark-select {
+  background-image: url("/images/dark-card-bg.jpg") !important;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+  background-position: center !important;
+  /* color: white !important; */
+  border-color: #f8f9fa !important;
+}
+/* убрать стрелки из номерного инпута */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* -/- для firefox */
+input[type="number"] {
+    -moz-appearance: textfield;
+    appearance: textfield; 
+}
+
+.options-text{
+  color:black !important;
+}
+.dark-table,
+.dark-table td,
+.dark-table th  {
+    background-image: url('/images/dark-card-bg.jpg') !important;
+    color: white;
+     background-repeat: no-repeat;  
+    background-size: cover;        
+    background-attachment: fixed; 
+}
+
+.light-table,
+.light-table td,
+.light-table th {
+    background-image: url('/images/light-card-bg.jpg') !important;
+    /* background-repeat: no-repeat;   */
+    /* background-size: cover;         */
+    background-attachment: fixed; 
+}
+
+.select-size{
+    height: 38px;
+    width: 35% ;
+}
+.m-6 {
+    margin-bottom: 2.25rem;
+}
+.notice-font-size{
+    font-size: 24px;
+    text-align: center;
+    color: red;
+}
+
+.title-text {
+    cursor: help;
+    text-decoration: underline dotted;
+    text-underline-offset: 3px;     
+    display: inline-block;   
+}
